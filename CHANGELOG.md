@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.0.1] - 2026-11-05
+
 ### Fixed
 
 - `BeforeSamlResponseEvent` à nouveau modifiable par les listeners : il était passé en `readonly` en 2.0.0, ce qui
