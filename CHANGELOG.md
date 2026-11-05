@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- `BeforeSamlResponseEvent` à nouveau modifiable par les listeners : il était passé en `readonly` en 2.0.0, ce qui
+  empêchait de renseigner le NameID et les attributs en IdP initiated
+
 ## [2.0.1] - 2026-06-06
 
 ### Added
